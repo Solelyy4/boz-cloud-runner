@@ -1,31 +1,27 @@
-=== TRACE 2026-11-28T18:04:01Z run 46167223056 ===
-2026-11-28T16:52:23Z === gateway_jalan mula: run=46167223056 masa_jalan=720m ===
-2026-11-28T16:52:23Z gateway python: /home/runner/work/boz-cloud-runner/boz-cloud-runner/home/installs/c39420b2a9392462/environments/236265ae42ef4fcc8ce6e6f2f48217a2/venv/bin/python
-JEJAK ditampal (masuk=True balas=True daftar=False): /home/runner/work/boz-cloud-runner/boz-cloud-runner/home/installs/c39420b2a9392462/environments/236265ae42ef4fcc8ce6e6f2f48217a2/workspace/plugins/platforms/telegram/adapter.py
-JEJAK ditampal (masuk=True balas=True daftar=False): /home/runner/work/boz-cloud-runner/boz-cloud-runner/home/installs/c39420b2a9392462/environments/c9971271e40e4070b9f86acfe3ceb5df/workspace/plugins/platforms/telegram/adapter.py
-JEJAK ditampal (masuk=True balas=True daftar=False): /home/runner/work/boz-cloud-runner/boz-cloud-runner/home/installs/c39420b2a9392462/environments/d80fefa3a70c4e35a64400925e498d11/workspace/plugins/platforms/telegram/adapter.py
-=== 2026-11-28T16:52:23Z mula ===
-JEJAK-MASUK: python=/home/runner/work/boz-cloud-runner/boz-cloud-runner/home/installs/c39420b2a9392462/environments/236265ae42ef4fcc8ce6e6f2f48217a2/venv/bin/python
-JEJAK-MASUK: telegram 22.8 -> /home/runner/work/boz-cloud-runner/boz-cloud-runner/home/installs/c39420b2a9392462/environments/236265ae42ef4fcc8ce6e6f2f48217a2/venv/lib/python3.14/site-packages/telegram/__init__.py
+=== TRACE 2026-11-29T01:17:47Z run 46210175603 ===
+2026-11-29T01:16:16Z === gateway_jalan mula: run=46210175603 masa_jalan=720m ===
+2026-11-29T01:16:16Z gateway python: /home/runner/work/boz-cloud-runner/boz-cloud-runner/home/installs/c39420b2a9392462/environments/e3601d0638dc40038a1dcafb5079776a/venv/bin/python
+JEJAK ditampal (masuk=True balas=True daftar=False): /home/runner/work/boz-cloud-runner/boz-cloud-runner/home/installs/c39420b2a9392462/environments/e3601d0638dc40038a1dcafb5079776a/workspace/plugins/platforms/telegram/adapter.py
+=== 2026-11-29T01:16:16Z mula ===
+JEJAK-MASUK: python=/home/runner/work/boz-cloud-runner/boz-cloud-runner/home/installs/c39420b2a9392462/environments/e3601d0638dc40038a1dcafb5079776a/venv/bin/python
+JEJAK-MASUK: telegram 22.8 -> /home/runner/work/boz-cloud-runner/boz-cloud-runner/home/installs/c39420b2a9392462/environments/e3601d0638dc40038a1dcafb5079776a/venv/lib/python3.14/site-packages/telegram/__init__.py
 JEJAK-MASUK: 1 fail PTB dijumpai
-  PATCH OK -> /home/runner/work/boz-cloud-runner/boz-cloud-runner/home/installs/c39420b2a9392462/environments/236265ae42ef4fcc8ce6e6f2f48217a2/venv/lib/python3.14/site-packages/telegram/ext/_application.py
+  PATCH OK -> /home/runner/work/boz-cloud-runner/boz-cloud-runner/home/installs/c39420b2a9392462/environments/e3601d0638dc40038a1dcafb5079776a/venv/lib/python3.14/site-packages/telegram/ext/_application.py
   sahkan: penanda=True (bait=85224)
 === selesai ===
-JANGAN-BUANG: 3 adapter dijumpai
-  selamat: tiada lagi drop_pending_updates=True dalam kod -> /home/runner/work/boz-cloud-runner/boz-cloud-runner/home/installs/c39420b2a9392462/environments/236265ae42ef4fcc8ce6e6f2f48217a2/workspace/plugins/platforms/telegram/adapter.py
-  selamat: tiada lagi drop_pending_updates=True dalam kod -> /home/runner/work/boz-cloud-runner/boz-cloud-runner/home/installs/c39420b2a9392462/environments/c9971271e40e4070b9f86acfe3ceb5df/workspace/plugins/platforms/telegram/adapter.py
-  selamat: tiada lagi drop_pending_updates=True dalam kod -> /home/runner/work/boz-cloud-runner/boz-cloud-runner/home/installs/c39420b2a9392462/environments/d80fefa3a70c4e35a64400925e498d11/workspace/plugins/platforms/telegram/adapter.py
+JANGAN-BUANG: 1 adapter dijumpai
+  selamat: tiada lagi drop_pending_updates=True dalam kod -> /home/runner/work/boz-cloud-runner/boz-cloud-runner/home/installs/c39420b2a9392462/environments/e3601d0638dc40038a1dcafb5079776a/workspace/plugins/platforms/telegram/adapter.py
 adapter: /home/runner/work/boz-cloud-runner/boz-cloud-runner/home/hermes-agent/plugins/platforms/telegram/adapter.py
 TAMPALAN GAGAL: corak panggilan _start_polling_once tidak sepadan
 AMARAN: tampal_409 gagal (bukan ralat maut)
-2026-11-28T16:52:23Z penulis nadi dipasang (pid=4020, setiap 45s)
-2026-11-28T16:52:23Z peronda rantaian dipasang (pid=4025, semak setiap 10 min)
-2026-11-28T16:52:23Z peronda latar dipasang (pid=4024, denyut 120s)
-2026-11-28T16:52:23Z webhook dipadam (mesej menunggu DIPELIHARA, drop_pending_updates=false)
-2026-11-28T16:52:23Z jeda 40s supaya sesi lama luput sebelum gateway menyambung
-{"masa": "2026-11-28T23:52:23+07:00", "getMe_http": 200, "getMe_saat": 0.361, "ok": true, "bot": "hermes_personal_sole_bot", "pending": 0}
-NADI OK: 1795884743 (git push, tanpa REST API)
-=== JAGA RANTAIAN 2026-11-28T16:52:25+0000 ===
+2026-11-29T01:16:17Z penulis nadi dipasang (pid=3672, setiap 45s)
+2026-11-29T01:16:17Z peronda rantaian dipasang (pid=3677, semak setiap 10 min)
+2026-11-29T01:16:17Z peronda latar dipasang (pid=3676, denyut 120s)
+2026-11-29T01:16:17Z webhook dipadam (mesej menunggu DIPELIHARA, drop_pending_updates=false)
+2026-11-29T01:16:17Z jeda 40s supaya sesi lama luput sebelum gateway menyambung
+{"masa": "2026-11-29T08:16:17+07:00", "getMe_http": 200, "getMe_saat": 0.778, "ok": true, "bot": "hermes_personal_sole_bot", "pending": 0}
+NADI OK: 1795914977 (git push, tanpa REST API)
+=== JAGA RANTAIAN 2026-11-29T01:16:18+0000 ===
   [HIDUP] groq         openai/gpt-oss-120b        ok (tool_calls)
   [HIDUP] groq         qwen/qwen3.8-27b           ok (tool_calls)
   [MATI ] nafimods     gpt-oss-120b               {'message': 'all keyless providers failed: ovh: HTTP 429 {\n
@@ -33,8 +29,8 @@ NADI OK: 1795884743 (git push, tanpa REST API)
   [MATI ] mistral      ministral-14b-latest       tiada choices
 RESULT: teraju sihat
 jejak-pemanjat: salinan workspace ditampal
-2026-11-28T16:53:03Z --- cubaan 1: mula gateway ---
-2026-11-28T16:53:03Z gateway pid=4084
+2026-11-29T01:16:57Z --- cubaan 1: mula gateway ---
+2026-11-29T01:16:57Z gateway pid=3739
 ┌─────────────────────────────────────────────────────────┐
 │           ☤ Hermes Gateway Starting...                 │
 ├─────────────────────────────────────────────────────────┤
@@ -42,197 +38,14 @@ jejak-pemanjat: salinan workspace ditampal
 │  Press Ctrl+C to stop                                   │
 └─────────────────────────────────────────────────────────┘
 
-2026-11-28 16:53:08,582 WARNING gateway.lifecycle_ledger: Previous gateway life (pid=3626, started_at=2026-11-28T02:42:21.623525+00:00) exited UNCLEANLY (no exit path ran — SIGKILL / OOM / VM death, or a process kill issued by the agent or one of its descendants, e.g. a pkill/taskkill of the host interpreter image; see #113667). last_heartbeat_at=2026-11-28T08:39:07.847327+00:00 last_mem={'rss_kib': 331240, 'mem_total_kib': 16366628, 'mem_available_kib': 15001944, 'swap_used_kib': 0} suspected_oom=False oom_kill_seen=False oom_kill_scope=None
-2026-11-28 16:53:08,882 WARNING hermes_plugins.platforms__telegram.adapter: [Telegram] Discovering Telegram API fallback IPs via DNS-over-HTTPS…
-2026-11-28 16:53:09,034 WARNING hermes_plugins.platforms__telegram.adapter: [Telegram] Connecting to Telegram (attempt 1/8)…
-2026-11-28 16:53:09,714 WARNING agent.auxiliary_unavailable: Auxiliary Nous client unavailable: Nous Portal runtime credentials unavailable: Hermes is not logged into Nous Portal. Run `hermes model` to re-authenticate. (code: nous_auth_missing)
-2026-11-28 16:53:09,715 WARNING agent.auxiliary_client: Auxiliary Nous client unavailable: no Nous authentication found (run: hermes auth).
-2026-11-28 16:53:09,715 WARNING agent.auxiliary_client: resolve_provider_client: nous requested but Nous Portal not configured (run: hermes auth)
-2026-11-28 16:53:09,717 WARNING agent.auxiliary_client: Auxiliary Nous client unavailable: no Nous authentication found (run: hermes auth).
-2026-11-28 16:53:09,718 WARNING agent.auxiliary_client: resolve_provider_client: nous requested but Nous Portal not configured (run: hermes auth)
-NADI OK: 1795884789 (git push, tanpa REST API)
-2026-11-28 16:53:20,033 WARNING hermes_plugins.platforms__telegram.adapter: [Telegram] Connected to Telegram (polling mode)
-2026-11-28T16:53:23Z SAMBUNG OK selepas 20s (bukti: baris 'Connected to Telegram')
-NADI OK: 1795884836 (git push, tanpa REST API)
-{"masa": "2026-11-28T23:54:24+07:00", "getMe_http": 200, "getMe_saat": 0.345, "ok": true, "bot": "hermes_personal_sole_bot", "pending": 0}
-NADI OK: 1795884882 (git push, tanpa REST API)
-NADI OK: 1795884928 (git push, tanpa REST API)
-NADI OK: 1795884974 (git push, tanpa REST API)
-{"masa": "2026-11-28T23:56:25+07:00", "getMe_http": 200, "getMe_saat": 0.342, "ok": true, "bot": "hermes_personal_sole_bot", "pending": 0}
-NADI OK: 1795885020 (git push, tanpa REST API)
-NADI OK: 1795885066 (git push, tanpa REST API)
-{"masa": "2026-11-28T23:58:26+07:00", "getMe_http": 200, "getMe_saat": 0.339, "ok": true, "bot": "hermes_personal_sole_bot", "pending": 0}
-NADI OK: 1795885113 (git push, tanpa REST API)
-NADI OK: 1795885159 (git push, tanpa REST API)
-NADI OK: 1795885205 (git push, tanpa REST API)
-{"masa": "2026-11-29T00:00:26+07:00", "getMe_http": 200, "getMe_saat": 0.407, "ok": true, "bot": "hermes_personal_sole_bot", "pending": 0}
-NADI OK: 1795885251 (git push, tanpa REST API)
-NADI OK: 1795885298 (git push, tanpa REST API)
-NADI OK: 1795885344 (git push, tanpa REST API)
-=== JAGA RANTAIAN 2026-11-28T17:02:27+0000 ===
-  [HIDUP] groq         openai/gpt-oss-120b        ok (tool_calls)
-  [HIDUP] groq         qwen/qwen3.8-27b           ok (tool_calls)
-  [MATI ] nafimods     gpt-oss-120b               {'message': 'all keyless providers failed: ovh: HTTP 429 {\n
-  [HIDUP] groq         openai/gpt-oss-120b        ok (tool_calls)
-  [MATI ] mistral      ministral-14b-latest       tiada choices
-RESULT: teraju sihat
-{"masa": "2026-11-29T00:02:29+07:00", "getMe_http": 200, "getMe_saat": 0.329, "ok": true, "bot": "hermes_personal_sole_bot", "pending": 0}
-NADI OK: 1795885390 (git push, tanpa REST API)
-2026-11-28T17:03:24Z denyut tick=10 pid=4084
-NADI OK: 1795885436 (git push, tanpa REST API)
-{"masa": "2026-11-29T00:04:30+07:00", "getMe_http": 200, "getMe_saat": 0.341, "ok": true, "bot": "hermes_personal_sole_bot", "pending": 0}
-NADI OK: 1795885482 (git push, tanpa REST API)
-NADI OK: 1795885529 (git push, tanpa REST API)
-NADI OK: 1795885575 (git push, tanpa REST API)
-{"masa": "2026-11-29T00:06:31+07:00", "getMe_http": 200, "getMe_saat": 0.492, "ok": true, "bot": "hermes_personal_sole_bot", "pending": 0}
-NADI OK: 1795885621 (git push, tanpa REST API)
-NADI OK: 1795885667 (git push, tanpa REST API)
-{"masa": "2026-11-29T00:08:31+07:00", "getMe_http": 200, "getMe_saat": 0.345, "ok": true, "bot": "hermes_personal_sole_bot", "pending": 0}
-NADI OK: 1795885713 (git push, tanpa REST API)
-NADI OK: 1795885760 (git push, tanpa REST API)
-NADI OK: 1795885806 (git push, tanpa REST API)
-{"masa": "2026-11-29T00:10:32+07:00", "getMe_http": 200, "getMe_saat": 0.331, "ok": true, "bot": "hermes_personal_sole_bot", "pending": 0}
-NADI OK: 1795885852 (git push, tanpa REST API)
-NADI OK: 1795885898 (git push, tanpa REST API)
-NADI OK: 1795885944 (git push, tanpa REST API)
-=== JAGA RANTAIAN 2026-11-28T17:12:30+0000 ===
-  [HIDUP] groq         openai/gpt-oss-120b        ok (tool_calls)
-  [HIDUP] groq         qwen/qwen3.8-27b           ok (tool_calls)
-  [MATI ] nafimods     gpt-oss-120b               {'message': 'all keyless providers failed: ovh: HTTP 429 {\n
-  [HIDUP] groq         openai/gpt-oss-120b        ok (tool_calls)
-  [MATI ] mistral      ministral-14b-latest       tiada choices
-RESULT: teraju sihat
-{"masa": "2026-11-29T00:12:33+07:00", "getMe_http": 200, "getMe_saat": 0.377, "ok": true, "bot": "hermes_personal_sole_bot", "pending": 0}
-NADI OK: 1795885990 (git push, tanpa REST API)
-2026-11-28T17:13:24Z denyut tick=20 pid=4084
-NADI OK: 1795886037 (git push, tanpa REST API)
-{"masa": "2026-11-29T00:14:34+07:00", "getMe_http": 200, "getMe_saat": 0.334, "ok": true, "bot": "hermes_personal_sole_bot", "pending": 0}
-NADI OK: 1795886083 (git push, tanpa REST API)
-NADI OK: 1795886129 (git push, tanpa REST API)
-NADI OK: 1795886175 (git push, tanpa REST API)
-{"masa": "2026-11-29T00:16:34+07:00", "getMe_http": 200, "getMe_saat": 0.335, "ok": true, "bot": "hermes_personal_sole_bot", "pending": 0}
-NADI OK: 1795886222 (git push, tanpa REST API)
-NADI OK: 1795886268 (git push, tanpa REST API)
-{"masa": "2026-11-29T00:18:35+07:00", "getMe_http": 200, "getMe_saat": 0.388, "ok": true, "bot": "hermes_personal_sole_bot", "pending": 0}
-NADI OK: 1795886314 (git push, tanpa REST API)
-NADI OK: 1795886360 (git push, tanpa REST API)
-NADI OK: 1795886406 (git push, tanpa REST API)
-{"masa": "2026-11-29T00:20:36+07:00", "getMe_http": 200, "getMe_saat": 0.326, "ok": true, "bot": "hermes_personal_sole_bot", "pending": 0}
-NADI OK: 1795886453 (git push, tanpa REST API)
-NADI OK: 1795886499 (git push, tanpa REST API)
-NADI OK: 1795886545 (git push, tanpa REST API)
-=== JAGA RANTAIAN 2026-11-28T17:22:32+0000 ===
-  [HIDUP] groq         openai/gpt-oss-120b        ok (tool_calls)
-  [HIDUP] groq         qwen/qwen3.8-27b           ok (tool_calls)
-  [MATI ] nafimods     gpt-oss-120b               {'message': 'all keyless providers failed: ovh: HTTP 429 {\n
-  [HIDUP] groq         openai/gpt-oss-120b        ok (tool_calls)
-  [MATI ] mistral      ministral-14b-latest       tiada choices
-RESULT: teraju sihat
-{"masa": "2026-11-29T00:22:36+07:00", "getMe_http": 200, "getMe_saat": 0.322, "ok": true, "bot": "hermes_personal_sole_bot", "pending": 0}
-NADI OK: 1795886591 (git push, tanpa REST API)
-2026-11-28T17:23:24Z denyut tick=30 pid=4084
-NADI OK: 1795886637 (git push, tanpa REST API)
-{"masa": "2026-11-29T00:24:37+07:00", "getMe_http": 200, "getMe_saat": 0.352, "ok": true, "bot": "hermes_personal_sole_bot", "pending": 0}
-NADI OK: 1795886683 (git push, tanpa REST API)
-NADI OK: 1795886730 (git push, tanpa REST API)
-NADI OK: 1795886776 (git push, tanpa REST API)
-{"masa": "2026-11-29T00:26:38+07:00", "getMe_http": 200, "getMe_saat": 0.38, "ok": true, "bot": "hermes_personal_sole_bot", "pending": 0}
-NADI OK: 1795886822 (git push, tanpa REST API)
-NADI OK: 1795886868 (git push, tanpa REST API)
-NADI OK: 1795886915 (git push, tanpa REST API)
-{"masa": "2026-11-29T00:28:38+07:00", "getMe_http": 200, "getMe_saat": 0.334, "ok": true, "bot": "hermes_personal_sole_bot", "pending": 0}
-NADI OK: 1795886961 (git push, tanpa REST API)
-NADI OK: 1795887007 (git push, tanpa REST API)
-{"masa": "2026-11-29T00:30:39+07:00", "getMe_http": 200, "getMe_saat": 0.328, "ok": true, "bot": "hermes_personal_sole_bot", "pending": 0}
-NADI OK: 1795887053 (git push, tanpa REST API)
-NADI OK: 1795887099 (git push, tanpa REST API)
-NADI OK: 1795887146 (git push, tanpa REST API)
-=== JAGA RANTAIAN 2026-11-28T17:32:35+0000 ===
-  [HIDUP] groq         openai/gpt-oss-120b        ok (teks)
-  [HIDUP] groq         qwen/qwen3.8-27b           ok (tool_calls)
-  [MATI ] nafimods     gpt-oss-120b               {'message': 'all keyless providers failed: ovh: HTTP 429 {\n
-  [HIDUP] groq         openai/gpt-oss-120b        ok (tool_calls)
-  [MATI ] mistral      ministral-14b-latest       tiada choices
-RESULT: teraju sihat
-{"masa": "2026-11-29T00:32:40+07:00", "getMe_http": 200, "getMe_saat": 0.332, "ok": true, "bot": "hermes_personal_sole_bot", "pending": 0}
-NADI OK: 1795887192 (git push, tanpa REST API)
-2026-11-28T17:33:24Z denyut tick=40 pid=4084
-NADI OK: 1795887238 (git push, tanpa REST API)
-{"masa": "2026-11-29T00:34:41+07:00", "getMe_http": 200, "getMe_saat": 0.415, "ok": true, "bot": "hermes_personal_sole_bot", "pending": 0}
-NADI OK: 1795887284 (git push, tanpa REST API)
-NADI OK: 1795887331 (git push, tanpa REST API)
-NADI OK: 1795887377 (git push, tanpa REST API)
-{"masa": "2026-11-29T00:36:41+07:00", "getMe_http": 200, "getMe_saat": 0.335, "ok": true, "bot": "hermes_personal_sole_bot", "pending": 0}
-NADI OK: 1795887423 (git push, tanpa REST API)
-NADI OK: 1795887469 (git push, tanpa REST API)
-NADI OK: 1795887515 (git push, tanpa REST API)
-{"masa": "2026-11-29T00:38:42+07:00", "getMe_http": 200, "getMe_saat": 0.343, "ok": true, "bot": "hermes_personal_sole_bot", "pending": 0}
-NADI OK: 1795887561 (git push, tanpa REST API)
-NADI OK: 1795887608 (git push, tanpa REST API)
-{"masa": "2026-11-29T00:40:43+07:00", "getMe_http": 200, "getMe_saat": 0.398, "ok": true, "bot": "hermes_personal_sole_bot", "pending": 0}
-NADI OK: 1795887654 (git push, tanpa REST API)
-NADI OK: 1795887700 (git push, tanpa REST API)
-NADI OK: 1795887746 (git push, tanpa REST API)
-=== JAGA RANTAIAN 2026-11-28T17:42:38+0000 ===
-  [HIDUP] groq         openai/gpt-oss-120b        ok (tool_calls)
-  [HIDUP] groq         qwen/qwen3.8-27b           ok (tool_calls)
-  [MATI ] nafimods     gpt-oss-120b               {'message': 'all keyless providers failed: ovh: HTTP 429 {\n
-  [HIDUP] groq         openai/gpt-oss-120b        ok (tool_calls)
-  [MATI ] mistral      ministral-14b-latest       tiada choices
-RESULT: teraju sihat
-{"masa": "2026-11-29T00:42:43+07:00", "getMe_http": 200, "getMe_saat": 0.334, "ok": true, "bot": "hermes_personal_sole_bot", "pending": 0}
-NADI OK: 1795887792 (git push, tanpa REST API)
-2026-11-28T17:43:24Z denyut tick=50 pid=4084
-NADI OK: 1795887839 (git push, tanpa REST API)
-{"masa": "2026-11-29T00:44:44+07:00", "getMe_http": 0, "getMe_saat": 0.216, "ok": false, "ralat": "", "pending": 0}
-NADI OK: 1795887885 (git push, tanpa REST API)
-NADI OK: 1795887931 (git push, tanpa REST API)
-NADI OK: 1795887977 (git push, tanpa REST API)
-{"masa": "2026-11-29T00:46:45+07:00", "getMe_http": 200, "getMe_saat": 0.35, "ok": true, "bot": "hermes_personal_sole_bot", "pending": 0}
-NADI OK: 1795888023 (git push, tanpa REST API)
-NADI OK: 1795888069 (git push, tanpa REST API)
-NADI OK: 1795888116 (git push, tanpa REST API)
-{"masa": "2026-11-29T00:48:45+07:00", "getMe_http": 200, "getMe_saat": 0.34, "ok": true, "bot": "hermes_personal_sole_bot", "pending": 0}
-NADI OK: 1795888162 (git push, tanpa REST API)
-NADI OK: 1795888208 (git push, tanpa REST API)
-{"masa": "2026-11-29T00:50:46+07:00", "getMe_http": 200, "getMe_saat": 0.334, "ok": true, "bot": "hermes_personal_sole_bot", "pending": 0}
-NADI OK: 1795888254 (git push, tanpa REST API)
-NADI OK: 1795888300 (git push, tanpa REST API)
-NADI OK: 1795888347 (git push, tanpa REST API)
-=== JAGA RANTAIAN 2026-11-28T17:52:40+0000 ===
-  [HIDUP] groq         openai/gpt-oss-120b        ok (tool_calls)
-  [HIDUP] groq         qwen/qwen3.8-27b           ok (tool_calls)
-  [MATI ] nafimods     gpt-oss-120b               {'message': 'all keyless providers failed: ovh: HTTP 429 {\n
-  [HIDUP] groq         openai/gpt-oss-120b        ok (tool_calls)
-  [MATI ] mistral      ministral-14b-latest       tiada choices
-RESULT: teraju sihat
-{"masa": "2026-11-29T00:52:47+07:00", "getMe_http": 200, "getMe_saat": 0.38, "ok": true, "bot": "hermes_personal_sole_bot", "pending": 0}
-NADI OK: 1795888393 (git push, tanpa REST API)
-2026-11-28T17:53:24Z denyut tick=60 pid=4084
-NADI OK: 1795888439 (git push, tanpa REST API)
-NADI OK: 1795888485 (git push, tanpa REST API)
-{"masa": "2026-11-29T00:54:47+07:00", "getMe_http": 200, "getMe_saat": 0.349, "ok": true, "bot": "hermes_personal_sole_bot", "pending": 0}
-NADI OK: 1795888531 (git push, tanpa REST API)
-NADI OK: 1795888578 (git push, tanpa REST API)
-{"masa": "2026-11-29T00:56:48+07:00", "getMe_http": 200, "getMe_saat": 0.345, "ok": true, "bot": "hermes_personal_sole_bot", "pending": 0}
-NADI OK: 1795888624 (git push, tanpa REST API)
-NADI OK: 1795888670 (git push, tanpa REST API)
-NADI OK: 1795888716 (git push, tanpa REST API)
-{"masa": "2026-11-29T00:58:49+07:00", "getMe_http": 200, "getMe_saat": 0.35, "ok": true, "bot": "hermes_personal_sole_bot", "pending": 0}
-NADI OK: 1795888763 (git push, tanpa REST API)
-NADI OK: 1795888809 (git push, tanpa REST API)
-{"masa": "2026-11-29T01:00:49+07:00", "getMe_http": 200, "getMe_saat": 0.327, "ok": true, "bot": "hermes_personal_sole_bot", "pending": 0}
-NADI OK: 1795888855 (git push, tanpa REST API)
-NADI OK: 1795888901 (git push, tanpa REST API)
-NADI OK: 1795888947 (git push, tanpa REST API)
-=== JAGA RANTAIAN 2026-11-28T18:02:43+0000 ===
-  [HIDUP] groq         openai/gpt-oss-120b        ok (tool_calls)
-  [HIDUP] groq         qwen/qwen3.8-27b           ok (tool_calls)
-  [MATI ] nafimods     gpt-oss-120b               {'message': 'all keyless providers failed: ovh: HTTP 429 {\n
-  [HIDUP] groq         openai/gpt-oss-120b        ok (tool_calls)
-  [MATI ] mistral      ministral-14b-latest       tiada choices
-RESULT: teraju sihat
-{"masa": "2026-11-29T01:02:50+07:00", "getMe_http": 200, "getMe_saat": 0.364, "ok": true, "bot": "hermes_personal_sole_bot", "pending": 0}
-NADI OK: 1795888994 (git push, tanpa REST API)
-2026-11-28T18:03:24Z denyut tick=70 pid=4084
-NADI OK: 1795889040 (git push, tanpa REST API)
+2026-11-29 01:17:03,629 WARNING gateway.lifecycle_ledger: Previous gateway life (pid=4084, started_at=2026-11-28T16:53:08.582422+00:00) exited UNCLEANLY (no exit path ran — SIGKILL / OOM / VM death, or a process kill issued by the agent or one of its descendants, e.g. a pkill/taskkill of the host interpreter image; see #113667). last_heartbeat_at=2026-11-28T22:49:52.025081+00:00 last_mem={'rss_kib': 344700, 'mem_total_kib': 16366632, 'mem_available_kib': 15004492, 'swap_used_kib': 0} suspected_oom=False oom_kill_seen=False oom_kill_scope=None
+2026-11-29 01:17:03,996 WARNING hermes_plugins.platforms__telegram.adapter: [Telegram] Discovering Telegram API fallback IPs via DNS-over-HTTPS…
+2026-11-29 01:17:04,137 WARNING hermes_plugins.platforms__telegram.adapter: [Telegram] Connecting to Telegram (attempt 1/8)…
+NADI OK: 1795915023 (git push, tanpa REST API)
+2026-11-29 01:17:04,984 WARNING agent.auxiliary_unavailable: Auxiliary Nous client unavailable: Nous Portal runtime credentials unavailable: Hermes is not logged into Nous Portal. Run `hermes model` to re-authenticate. (code: nous_auth_missing)
+2026-11-29 01:17:04,984 WARNING agent.auxiliary_client: Auxiliary Nous client unavailable: no Nous authentication found (run: hermes auth).
+2026-11-29 01:17:04,985 WARNING agent.auxiliary_client: resolve_provider_client: nous requested but Nous Portal not configured (run: hermes auth)
+2026-11-29 01:17:04,988 WARNING agent.auxiliary_client: Auxiliary Nous client unavailable: no Nous authentication found (run: hermes auth).
+2026-11-29 01:17:04,988 WARNING agent.auxiliary_client: resolve_provider_client: nous requested but Nous Portal not configured (run: hermes auth)
+2026-11-29 01:17:15,344 WARNING hermes_plugins.platforms__telegram.adapter: [Telegram] Connected to Telegram (polling mode)
+2026-11-29T01:17:17Z SAMBUNG OK selepas 20s (bukti: baris 'Connected to Telegram')
