@@ -1,4 +1,4 @@
-=== TRACE 2026-11-29T17:37:14Z run 46286626937 ===
+=== TRACE 2026-11-29T17:38:45Z run 46286626937 ===
 2026-11-29T16:57:36Z === gateway_jalan mula: run=46286626937 masa_jalan=720m ===
 2026-11-29T16:57:36Z gateway python: /home/runner/work/boz-cloud-runner/boz-cloud-runner/home/installs/c39420b2a9392462/environments/d6da352289e0402a81b1fb25465ac845/venv/bin/python
 JEJAK ditampal (masuk=True balas=True daftar=False): /home/runner/work/boz-cloud-runner/boz-cloud-runner/home/installs/c39420b2a9392462/environments/d6da352289e0402a81b1fb25465ac845/workspace/plugins/platforms/telegram/adapter.py
@@ -142,3 +142,14 @@ NADI OK: 1795973721 (git push, tanpa REST API)
 {"masa": "2026-11-30T00:35:51+07:00", "getMe_http": 200, "getMe_saat": 0.353, "ok": true, "bot": "hermes_personal_sole_bot", "pending": 0}
 NADI OK: 1795973768 (git push, tanpa REST API)
 NADI OK: 1795973814 (git push, tanpa REST API)
+NADI OK: 1795973860 (git push, tanpa REST API)
+=== JAGA RANTAIAN 2026-11-29T17:37:47+0000 ===
+  [HIDUP] groq         openai/gpt-oss-120b        ok (tool_calls)
+  [HIDUP] groq         qwen/qwen3.8-27b           ok (tool_calls)
+  [MATI ] nafimods     gpt-oss-120b               {'message': 'all keyless providers failed: ovh: HTTP 429 {\n
+  [HIDUP] groq         openai/gpt-oss-120b        ok (tool_calls)
+  [MATI ] mistral      ministral-14b-latest       tiada choices
+RESULT: teraju sihat
+{"masa": "2026-11-30T00:37:52+07:00", "getMe_http": 200, "getMe_saat": 0.413, "ok": true, "bot": "hermes_personal_sole_bot", "pending": 0}
+NADI OK: 1795973906 (git push, tanpa REST API)
+2026-11-29T17:38:38Z denyut tick=40 pid=3978
