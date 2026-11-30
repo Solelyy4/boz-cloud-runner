@@ -1,4 +1,4 @@
-=== RUN 46286626937 2026-11-29T22:54:56Z ===
+=== RUN 46337653061 2026-11-30T07:55:01Z ===
 !!! GERBANG GAGAL (status=failure) !!!
 Gateway TIDAK dimulakan. Punca: satu atau lebih pautan model MATI
 atau had 429 berpanjangan. Semak langkah 'GERBANG' dalam run ini.
