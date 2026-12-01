@@ -1,11 +1,11 @@
-=== RUN 46337653061 2026-11-30T07:55:01Z ===
+=== RUN 46515927306 2026-12-01T03:22:03Z ===
 !!! GERBANG GAGAL (status=failure) !!!
 Gateway TIDAK dimulakan. Punca: satu atau lebih pautan model MATI
 atau had 429 berpanjangan. Semak langkah 'GERBANG' dalam run ini.
 Bot TIDAK menerima sebarang mesej dalam run ini.
 
 --- peronda (bukti rangkaian runner) ---
-denyut: 178 | sihat: 178 | gagal: 0
+denyut: 176 | sihat: 176 | gagal: 0
 kadar sihat: 100%
 
 --- gerbang balasan (bukti pasang) ---
