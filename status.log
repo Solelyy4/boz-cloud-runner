@@ -1,14 +1,15 @@
-=== RUN 46515927306 2026-12-01T03:22:03Z ===
-!!! GERBANG GAGAL (status=failure) !!!
+=== RUN 46819245947 2026-12-02T05:46:03Z ===
+!!! GERBANG GAGAL (status=skipped) !!!
 Gateway TIDAK dimulakan. Punca: satu atau lebih pautan model MATI
 atau had 429 berpanjangan. Semak langkah 'GERBANG' dalam run ini.
 Bot TIDAK menerima sebarang mesej dalam run ini.
 
 --- peronda (bukti rangkaian runner) ---
-denyut: 176 | sihat: 176 | gagal: 0
-kadar sihat: 100%
+[tiada] status_peronda.jsonl
+tiada data peronda
 
---- gerbang balasan (bukti pasang) ---
-{"penapis_dimuat": true, "chat": "8043910371", "sapaan_dipotong": "Yo BOZ. Aku di sini — nak buat apa?", "tugasan_dikekalkan": "SIAP: 31 rekod -> bing=6\nhttps://news.google.com/rss/x", "stat": {"diperiksa": 2, "dipotong": 1, "diluluskan": 1, "ralat": 0}}
+--- gerbang balasan: TIADA BUKTI /tmp/gerbang_bukti.json ---
+    Langkah 'GERBANG BALASAN' mungkin tidak berjalan. Semak run.
+
 --- gw.log (60 baris terakhir) ---
 tiada log gateway
